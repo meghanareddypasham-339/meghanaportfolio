@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Restaurant</title>
+
+<script>
+function showOutput() {
+    window.location.href = "restaurant.html";
+}
+</script>
+
+</head>
+
+<body>
+
+<center>
+<h1>Restaurant</h1>
+</center>
+
+<p>
+The #header style is used to design the header section of the webpage. It sets a background image using background-image: url('food.jpg'), which displays the image as the header background. The property background-size: cover ensures the image covers the entire header area, while background-repeat: no-repeat prevents the image from repeating. background-position: center keeps the image centered in the header, and background-attachment: fixed makes the background image stay fixed when the page scrolls, creating a simple parallax effect. The margin: 0px and padding: 0px remove any default spacing around the header. Inside the header, the .overlay class creates a semi-transparent layer over the background image using background-color: rgb(255,255,255,0.6), which is a white color with transparency so the background can still be seen. It also sets the text color to blue and centers the text using text-align: center.
+
+The .section class is used to style different content sections of the webpage. It gives each section a white background, 20px padding for space inside the section, 35px margin at the bottom to separate sections, and border-radius: 6px to make slightly rounded corners. The .content class adds a 2px violet border, 5px margin, and 10px padding around the content and uses overflow: auto so that floating elements inside the container are properly handled. The .left class floats elements to the left side of the container with float: left and gives them 30% width. Similarly, the .right class floats elements to the right side with float: right and also gives them 30% width.
+</p>
+
+<img src="hotelimg.png" width="100%" height="400px">
+<br><br>
+
+<img src="hotel2.png" width="100%" height="400px">
+<br><br>
+
+<button onclick="showOutput()">Output</button>
+
+</body>
+</html>

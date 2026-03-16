@@ -1,0 +1,301 @@
+
+
+*{
+    font-size: medium;
+}
+body {
+    margin: 0;
+  
+ background: url('https://visme.co/blog/wp-content/uploads/2017/07/50-Beautiful-and-Minimalist-Presentation-Backgrounds-031.jpg');
+ background-repeat: no-repeat ; background-size: cover; 
+}
+
+/* Navigation Bar */
+nav {color: lavender;
+    padding: 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;  
+    justify-content: center; 
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+    text-align: center;
+    font-size: 30px;
+}
+
+nav ul li a {
+    color:rgb(131, 81, 89) ;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ea3654;
+}
+
+
+
+footer {
+    background-color:lavender;
+    margin: 0px;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+footer p{
+    margin: 0;
+    color:#f4f4f4;
+    font-size: 20px;
+}
+
+
+/* INDEX PAGE ONLY */
+.index-container{
+text-align:center;
+padding:40px;
+}
+
+.photo-container img{
+width:170px;
+height: 170px;
+border-radius:50%;
+margin:20px 0;
+border:4px solid white;
+}
+
+.about-card{
+width:60%;
+margin:auto;
+padding:25px;
+background:rgba(0,0,0,0.55);
+color:white;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.5);
+line-height:1.6;
+}
+
+/* ===== PROJECTS SECTION ===== */
+
+.projects-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: transparent; /* keeps your background image */
+}
+
+.section-title {
+  margin-bottom: 40px;
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.projects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.project-card {
+  width: 320px;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+.project-card h3 {
+  margin-bottom: 12px;
+  color: lightskyblue;
+}
+
+.project-card p {
+  margin-bottom: 10px;
+  color:black;
+  line-height: 1.6;
+}
+
+.tech {
+  font-weight: bold;
+  color: #00adb5;
+}
+
+.project-link {
+  text-decoration: black;
+  text-decoration: black;
+  color: black;
+
+
+}
+a{
+   text-decoration: none;
+   color: red;
+}
+/* ===== EDUCATION SECTION ===== */
+
+.education-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: transparent;
+}
+
+.education {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.education-card {
+  width: 320px;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.education-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+.education-card h3 {
+  margin-bottom: 10px;
+  color: lightskyblue;
+}
+
+.education-card p {
+  margin-bottom: 8px;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.year {
+  font-weight: bold;
+  color: #00adb5;
+}
+/* ===== SKILLS SECTION (CARD STYLE) ===== */
+
+.skills-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: transparent;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Skill Card */
+.skill-card {
+  width: 320px;
+  padding: 22px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+/* Skill Title */
+.skill-card h3 {
+  margin-bottom: 10px;
+  color: lightskyblue;   /* light sky blue */
+}
+
+/* Skill Description */
+.skill-card p {
+  color: #ffffff;
+  line-height: 1.6;
+ 
+}
+.skill-card img{
+width:60px;
+height:60px;
+margin-bottom:12px;
+}
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-card {
+  width: 360px;
+  margin: auto;
+  padding: 25px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  color: #ffffff;
+}
+
+/* FORM */
+.contact-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-card label {
+  margin: 10px 0 5px;
+}
+
+.contact-card input,
+.contact-card textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.contact-card button {
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: lightskyblue;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-card button:hover {
+  background: #00adb5;
+}
+
+/* CONTACT INFO *
+.contact-info {
+  margin-top: 20px;
+  text-align: center;
+}
